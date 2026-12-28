@@ -1,0 +1,36 @@
+{
+  "name": "brand_reel_v1",
+  "width": 1080, "height": 1920, "fps": 50,
+  "footage": "talk.mp4", "footage_size": [1080, 1920], "footage_fps": 50,
+  "face": [0.5, 0.42],
+  "cuts": [{"in": 0.0, "out": 12.4}, {"in": 13.1, "out": 24.0}],
+  "brand": {"accent": "#E05504", "dark": "#101511", "light": "#FDF9F0", "paper": "#FDFDF5", "logo": "logo.png", "contact": "00000 00000"},
+  "music": null,
+  "sfx": [],
+  "beats": [
+    {"t": 0.0, "d": 1.9, "scene": "talk", "place": "top", "extra": "rings", "settle": true, "lines": [
+      {"t": 0.1, "text": "You want to grow", "size": "small"}, {"t": 0.25, "text": "YOUR BRAND", "size": "big"}]},
+    {"t": 1.9, "d": 0.8, "scene": "talk", "zoom": 1.18, "place": "bottom", "lines": [{"t": 0.05, "text": "But...", "size": "huge"}]},
+    {"t": 2.7, "d": 1.6, "scene": "talk", "place": "top", "list": ["Hook?", "Story?", "Ending?"], "lines": [
+      {"t": 0.1, "text": "How do you", "size": "small"}, {"t": 0.3, "text": "script it?", "size": "big", "anim": "type"}]},
+    {"t": 4.3, "d": 1.4, "scene": "window", "place": "top", "lines": [
+      {"t": 0.0, "text": "How do you", "size": "small"}, {"t": 0.1, "text": "shoot it?", "size": "big", "anim": "blur"}]},
+    {"t": 5.7, "d": 1.8, "scene": "phone", "place": "top", "words": ["Reel?", "Offer?", "Tips?", "...?"], "lines": [
+      {"t": 0.0, "text": "What content", "size": "small"}, {"t": 0.4, "text": "do you post?", "size": "big"}]},
+    {"t": 7.5, "d": 2.0, "scene": "talk", "place": "bottom", "words": ["Script?", "Shoot?", "Edit?", "Design?", "Post?"], "lines": [
+      {"t": 0.4, "text": "Still thinking it through?", "size": "small"}]},
+    {"t": 9.5, "d": 1.4, "scene": "talk", "place": "top", "extra": "dot", "lines": [{"t": 0.3, "text": "One solution", "size": "big"}]},
+    {"t": 10.9, "d": 1.8, "scene": "logo"},
+    {"t": 12.7, "d": 1.2, "scene": "paper", "place": "card", "lines": [
+      {"t": 0.1, "text": "Script", "size": "big"}, {"t": 0.4, "text": "writing", "size": "big", "accent": true}]},
+    {"t": 13.9, "d": 1.2, "scene": "color", "place": "card", "glyph": "g", "lines": [
+      {"t": 0.1, "text": "Graphic", "size": "big"}, {"t": 0.4, "text": "design", "size": "big"}]},
+    {"t": 15.1, "d": 2.2, "scene": "cards", "place": "card", "cards": ["New|arrivals", "Our|story", "How|it's made", "Meet|the team"], "lines": [
+      {"t": 0.1, "text": "Social media", "size": "big"}, {"t": 0.6, "text": "management", "size": "big", "accent": true}]},
+    {"t": 17.3, "d": 2.2, "scene": "dark", "place": "stack", "lines": [
+      {"t": 0.1, "text": "We build", "size": "small"}, {"t": 0.3, "text": "YOUR", "size": "huge"},
+      {"t": 0.7, "text": "ONLINE", "size": "huge"}, {"t": 1.0, "text": "PRESENCE", "size": "huge"}]},
+    {"t": 19.5, "d": 3.8, "scene": "talk", "zoom": 1.18, "place": "bottom", "underline": true, "lines": [{"t": 0.1, "text": "We take care of it.", "size": "big"}]},
+    {"t": 23.3, "d": 3.5, "scene": "logo", "contact": true}
+  ]
+}
