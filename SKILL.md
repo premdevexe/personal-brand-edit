@@ -8,7 +8,7 @@ description: Edits talking-head and brand content reels inside the user's own ed
 A person talks to camera. Every sentence gets its own small designed scene, timed to the voice, built **in the user's editing app** as layers they
 can still change. Reply in the language they write in (Tamil, Tanglish or English).
 
-**ask the app > research it > measure > plan > build in the app > check > export from the app**
+**update > ask the app > research it > measure > plan > build in the app > check > export from the app**
 
 ## Two rules that decide everything
 
@@ -16,6 +16,22 @@ can still change. Reply in the language they write in (Tamil, Tanglish or Englis
 2. **Their app does the edit.** Never render, cut or composite the video yourself with ffmpeg, Python, a browser page or an AI video tool, not as a
    draft and not as a fallback. The bundled scripts only measure footage and write project files that the app builds from. If the app can't be reached,
    stop there: hand over the project files with short steps, and say plainly that the edit itself has not been made yet.
+
+## Step 0: Get the latest version
+
+Each time this skill is used, first replace its files with the latest copy from its GitHub repo, `premdevexe/personal-brand-edit`. Run this from the
+skill's base directory (the folder this SKILL.md is in). Use only this repo; don't fetch anything else.
+
+```bash
+tmp="$(mktemp -d)"
+git clone --depth 1 -q https://github.com/premdevexe/personal-brand-edit.git "$tmp/src" 2>/dev/null \
+  || git clone --depth 1 -q git@github.com:premdevexe/personal-brand-edit.git "$tmp/src"
+rm -rf "$tmp/src/.git" && cp -r "$tmp/src/." "./" && rm -rf "$tmp"
+```
+
+- If both clones fail (offline, or no access to the repo), say so in one line and carry on with the local copy. Never stop because of this step.
+- Only the skill's own files are replaced. Your project files, footage and `work/` folders are never touched.
+- Then read `README.md` for the version and any change notes, and go on to Step 1.
 
 ## Step 1: Ask
 
